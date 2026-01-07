@@ -1,0 +1,1214 @@
+{
+  "Administrativos": [
+    {
+      "name": "Ruído (head-fone)",
+      "source": "Durante atendimentos telefônicos com headset em volume elevado/uso contínuo"
+    },
+    {
+      "name": "Iluminação inadequada",
+      "source": "Durante atividades em ambiente com iluminância insuficiente, sombras ou ofuscamento"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza de banheiros e coleta/manuseio de resíduos"
+    },
+    {
+      "name": "Assento inadequado",
+      "source": "Durante uso de cadeira sem regulagem e/ou em mau estado"
+    },
+    {
+      "name": "Encosto do assento inadequado ou ausente",
+      "source": "Durante uso de cadeira sem apoio lombar adequado"
+    },
+    {
+      "name": "Postura sentada",
+      "source": "Durante trabalho administrativo em computador por períodos prolongados"
+    },
+    {
+      "name": "Uso constante da voz",
+      "source": "Durante atendimento/recepção/aulas internas sem amplificação de voz quando aplicável"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de equipamentos/ tomadas com sobrecarga, extensões e fiações aparentes"
+    }
+  ],
+  "Lojas de roupas e afins": [
+    {
+      "name": "Iluminação inadequada",
+      "source": "Durante atendimento e reposição em ambientes com iluminação insuficiente"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza de banheiros e manejo de resíduos"
+    },
+    {
+      "name": "Assento inadequado",
+      "source": "Durante uso de cadeiras danificadas ou sem ergonomia no caixa/admin"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante reposição e movimentação de caixas/mercadorias"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimento no salão de vendas/caixa por longos períodos"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante limpeza com piso molhado e ausência de medidas antiderrapantes"
+    }
+  ],
+  "Restaurantes e cozinhas industriais": [
+    {
+      "name": "Calor",
+      "source": "Durante operação de fogões, fornos, chapas e fritadeiras"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza de banheiros e manejo de resíduos orgânicos"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante preparo, cocção e montagem de pratos em jornada contínua"
+    },
+    {
+      "name": "Gás GLP",
+      "source": "Durante uso de botijões/centrais (mangueiras, reguladores, conexões)"
+    },
+    {
+      "name": "Máquinas e/ou equipamentos rotativos",
+      "source": "Durante uso de processadores, moedores, batedeiras e fatiadores"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante lavagem/preparo com água, gordura e produtos de limpeza"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de equipamentos com instalações improvisadas/sobrecargas"
+    },
+    {
+      "name": "Superfície aquecida",
+      "source": "Durante manuseio de panelas, chapas e formas recém-aquecidas"
+    },
+    {
+      "name": "Objetos afiados",
+      "source": "Durante uso de facas, lâminas e raladores"
+    }
+  ],
+  "Hospitalares e de saúde": [
+    {
+      "name": "Fungos, bactérias e vírus (contato com pacientes)",
+      "source": "Durante assistência e contato com pacientes, sangue, secreções e materiais contaminados"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza e desinfecção de ambientes e manejo de resíduos"
+    },
+    {
+      "name": "Esforço físico",
+      "source": "Durante mobilização, transferência e manipulação de pacientes"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimento contínuo e deslocamentos frequentes em corredores"
+    },
+    {
+      "name": "Trabalho noturno",
+      "source": "Durante plantões e jornadas prolongadas em horário noturno"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de equipamentos com cabos danificados e tomadas sobrecarregadas"
+    },
+    {
+      "name": "Trabalho com perfurocortantes",
+      "source": "Durante procedimentos com agulhas, lancetas, bisturis e descarte"
+    }
+  ],
+  "Farmácias e estabelecimentos de saúde": [
+    {
+      "name": "Fungos, bactérias e vírus (contato com pacientes)",
+      "source": "Durante atendimento ao público e realização de testes rápidos"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza e manuseio de resíduos"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimento em balcão e reposição/organização de estoque"
+    },
+    {
+      "name": "Trabalho com perfurocortantes",
+      "source": "Durante aplicação de injetáveis, testes e descarte de agulhas/lancetas"
+    }
+  ],
+  "Laboratórios de análises clínicas": [
+    {
+      "name": "Fungos, bactérias e vírus (trabalho em laboratórios)",
+      "source": "Durante manipulação de amostras biológicas (sangue, urina, fezes)"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante descarte e limpeza de materiais contaminados"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante coletas em pé e preparo de amostras"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de equipamentos com necessidade de aterramento/DR e tomadas adequadas"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante operação de autoclaves, compressores e sistemas pressurizados"
+    },
+    {
+      "name": "Superfície aquecida",
+      "source": "Durante uso de autoclave e equipamentos térmicos"
+    },
+    {
+      "name": "Trabalho com perfurocortantes",
+      "source": "Durante coletas e manuseio de agulhas, lancetas e lâminas"
+    }
+  ],
+  "Consultórios de odontologia": [
+    {
+      "name": "Radiação ionizante (RX)",
+      "source": "Durante uso de aparelho de radiografia odontológica"
+    },
+    {
+      "name": "Fungos, bactérias e vírus (contato com pacientes)",
+      "source": "Durante atendimento clínico com saliva/sangue e descarte de resíduos"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimentos prolongados e procedimentos"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de equipamentos elétricos e extensões/benjamins"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressor odontológico e sistemas pneumáticos"
+    },
+    {
+      "name": "Superfície aquecida",
+      "source": "Durante esterilização em autoclave (contato acidental)"
+    },
+    {
+      "name": "Trabalho com perfurocortantes",
+      "source": "Durante manuseio de agulhas, brocas, lâminas e bisturis"
+    }
+  ],
+  "Gesseiros e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante uso de furadeiras, marteletes e ferramentas elétricas"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de marteletes, lixadeiras e ferramentas vibratórias"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante transporte de placas, perfis e sacos/volumes"
+    },
+    {
+      "name": "Queda de materiais",
+      "source": "Durante transporte e montagem de placas/ferramentas em altura"
+    },
+    {
+      "name": "Trabalho em altura",
+      "source": "Durante instalação de forros/placas acima de 2m (escadas/andaimes)"
+    },
+    {
+      "name": "Partículas volantes",
+      "source": "Durante lixamento e cortes com risco de partículas no ar"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante furação de paredes e corte de materiais"
+    },
+    {
+      "name": "Objetos afiados",
+      "source": "Durante uso de estiletes, facas e objetos cortantes"
+    }
+  ],
+  "Restaurantes de praia (garçons/atendentes/bartender)": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante atendimento externo sob sol por períodos prolongados"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição solar direta sem proteção física/solar"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimento contínuo e deslocamento constante"
+    }
+  ],
+  "Construção, obras e afins": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante atividades externas no canteiro sob insolação"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição solar direta em serviços externos"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de marteletes, serras, betoneiras e equipamentos pneumáticos"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de marteletes, lixadeiras e compactadores manuais"
+    },
+    {
+      "name": "Poeira mineral (sílica)",
+      "source": "Durante corte, perfuração e demolição de concreto/alvenaria"
+    },
+    {
+      "name": "Cimento",
+      "source": "Durante preparo e aplicação de argamassa/reboco e contato com poeira"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante transporte de sacos, ferramentas e materiais pesados"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de equipamentos com correias/polias e áreas de risco"
+    },
+    {
+      "name": "Máquinas e/ou equipamentos rotativos",
+      "source": "Durante uso de serra circular, betoneiras, esmerilhadeiras e similares"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante circulação em obra com lama, entulho e desníveis"
+    },
+    {
+      "name": "Queda de materiais",
+      "source": "Durante trabalhos em altura com ferramentas e blocos mal fixados"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de extensões improvisadas e fiação danificada no canteiro"
+    },
+    {
+      "name": "Trabalho em altura",
+      "source": "Durante atividades em andaimes, escadas, lajes e coberturas"
+    },
+    {
+      "name": "Partículas volantes",
+      "source": "Durante demolições e movimentação de materiais com poeira/fragmentos"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante corte, esmerilhamento e demolições"
+    },
+    {
+      "name": "Equipamento de elevação",
+      "source": "Durante içamentos com guinchos, gruas e talhas"
+    }
+  ],
+  "Distribuidora de gás e afins": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante trabalho externo sob sol em carga/descarga"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição solar direta em pátio e entregas"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante manuseio de botijões e volumes pesados"
+    },
+    {
+      "name": "Acidente de trânsito",
+      "source": "Durante entregas e transporte de botijões em vias urbanas/rodoviárias"
+    },
+    {
+      "name": "Atmosfera inflamável e/ou explosiva",
+      "source": "Durante vazamentos e acúmulo de gás em áreas sem ventilação adequada"
+    },
+    {
+      "name": "Gás GLP",
+      "source": "Durante armazenamento/manuseio de botijões e conexões/reguladores"
+    },
+    {
+      "name": "Líquidos inflamáveis",
+      "source": "Durante manuseio/armazenamento de combustíveis e produtos inflamáveis quando aplicável"
+    },
+    {
+      "name": "Queda de objetos pesados",
+      "source": "Durante empilhamento/armazenagem de botijões instáveis"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação em áreas com painéis elétricos e risco de sobrecarga"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante manuseio de cilindros/linhas pressurizadas e testes"
+    }
+  ],
+  "Oficinas, serralherias, tornearias e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante operação de tornos, serras, esmeris e compressores"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de ferramentas vibratórias (lixadeiras, marteletes)"
+    },
+    {
+      "name": "Diesel",
+      "source": "Durante limpeza/manuseio de combustíveis e abastecimento quando aplicável"
+    },
+    {
+      "name": "Gasolina",
+      "source": "Durante abastecimento, limpeza de peças e manuseio de inflamáveis quando aplicável"
+    },
+    {
+      "name": "Óleos minerais",
+      "source": "Durante lubrificação, manuseio de graxas e contato com peças oleosas"
+    },
+    {
+      "name": "Óleo queimado",
+      "source": "Durante troca de óleo e armazenamento temporário de óleo usado"
+    },
+    {
+      "name": "Fumos metálicos",
+      "source": "Durante soldagem e corte térmico de metais"
+    },
+    {
+      "name": "Vapores orgânicos (tintas / solventes / thinner)",
+      "source": "Durante pintura, desengraxe e uso de solventes"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de peças metálicas e ferramentas pesadas"
+    },
+    {
+      "name": "Líquidos inflamáveis",
+      "source": "Durante armazenamento/manuseio de inflamáveis (tintas/solventes/combustíveis)"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de prensas, tornos, serras e polias expostas"
+    },
+    {
+      "name": "Máquinas e/ou equipamentos rotativos",
+      "source": "Durante operação de equipamentos em alta rotação (esmeris, furadeiras)"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de máquinas com fiação danificada, sobrecarga e improvisos"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressores e reservatórios pressurizados"
+    },
+    {
+      "name": "Partículas volantes",
+      "source": "Durante lixamento/corte com fragmentos dispersos"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante esmerilhamento, corte e rebarba de metais"
+    },
+    {
+      "name": "Equipamento de elevação",
+      "source": "Durante movimentação de cargas com talhas, pontes ou macacos"
+    },
+    {
+      "name": "Componentes mecânicos aquecidos",
+      "source": "Durante contato acidental com motores e partes aquecidas em operação"
+    },
+    {
+      "name": "Superfície aquecida",
+      "source": "Durante manuseio de peças após solda/corte ou aquecimento"
+    }
+  ],
+  "Serraria, marcenaria e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante operação de serras, plainas, lixadeiras e máquinas de corte"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de lixadeiras e ferramentas elétricas"
+    },
+    {
+      "name": "Vapores orgânicos (tintas / solventes / thinner)",
+      "source": "Durante aplicação de vernizes, colas e solventes"
+    },
+    {
+      "name": "Poeira de madeira",
+      "source": "Durante corte, lixamento e polimento com geração de serragem/poeira"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de tábuas, chapas e painéis"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de serras, plainas e eixos expostos"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de máquinas com fiação exposta/deficiente e extensões"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressores e linhas pneumáticas"
+    },
+    {
+      "name": "Partículas volantes",
+      "source": "Durante varrição/corte com partículas suspensas"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante corte e lixamento com risco de estilhaços"
+    },
+    {
+      "name": "Farpa de madeira",
+      "source": "Durante manuseio de peças brutas/quebradas"
+    }
+  ],
+  "Lavanderias industriais e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante operação de máquinas (centrífugas, motores) em funcionamento"
+    },
+    {
+      "name": "Umidade",
+      "source": "Durante triagem/lavagem com respingos, vapores e acúmulo de água"
+    },
+    {
+      "name": "Produtos de limpeza (desengraxantes, detergentes)",
+      "source": "Durante uso de alvejantes, detergentes e neutralizantes"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante manuseio de sacos, cestos e fardos de roupas"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante triagem, operação de máquinas e dobra por longos períodos"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de lavadoras, centrífugas e calandras"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de máquinas em contato com umidade e painéis elétricos"
+    },
+    {
+      "name": "Superfície aquecida",
+      "source": "Durante contato com calandras, passadorias e tubulações quentes"
+    }
+  ],
+  "Instalação de cabos (internet/telecom)": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante trabalho externo sob sol em instalações"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição à radiação solar em campo"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante uso de furadeiras e ferramentas elétricas"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de furadeiras e ferramentas vibratórias"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante transporte de bobinas de cabo, escadas e ferramentas"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante instalações prolongadas em postura de pé"
+    },
+    {
+      "name": "Acidente de trânsito",
+      "source": "Durante deslocamentos para atendimento em veículos"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante circulação em telhados/escadas com risco de escorregamento"
+    },
+    {
+      "name": "Queda de materiais",
+      "source": "Durante içamento/manuseio de ferramentas e materiais em altura"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante proximidade de redes elétricas e infraestrutura energizada"
+    },
+    {
+      "name": "Trabalho em altura",
+      "source": "Durante trabalho em postes, telhados e escadas altas"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante furação e fixações em alvenaria"
+    }
+  ],
+  "Padarias, panificação e afins": [
+    {
+      "name": "Calor",
+      "source": "Durante operação de fornos, estufas e ambiente quente"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de motores e máquinas de produção"
+    },
+    {
+      "name": "Poeiras de grãos (milho, soja, algodão)",
+      "source": "Durante manuseio de farinha e ingredientes em pó (poeira orgânica)"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante manuseio de sacos de farinha, bandejas e caixas"
+    },
+    {
+      "name": "Repetição continuada de movimentos das mãos e braços",
+      "source": "Durante modelagem, embalagem e tarefas repetitivas"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante produção e atendimento contínuos"
+    },
+    {
+      "name": "Máquinas e/ou equipamentos rotativos",
+      "source": "Durante uso de masseiras, cilindros, fatiadoras e batedeiras"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante limpeza e manuseio com água/farinha no piso"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de equipamentos mal aterrados, sobrecarregados ou improvisados"
+    },
+    {
+      "name": "Objetos afiados",
+      "source": "Durante uso de facas, cortadores e lâminas de fatiadores"
+    }
+  ],
+  "Açougue e afins": [
+    {
+      "name": "Frio",
+      "source": "Durante permanência em câmaras frias e balcões refrigerados"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação contínua de máquinas e compressores"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de peças e caixas de carne"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimento e corte contínuo"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de serras, moedores e fatiadores"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante presença de água, sangue e gordura no piso"
+    },
+    {
+      "name": "Queda de objetos pesados",
+      "source": "Durante empilhamento e manuseio de caixas e peças pesadas"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de equipamentos com fiação defeituosa e painéis"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante corte com fragmentos de ossos, carne ou gordura"
+    },
+    {
+      "name": "Objetos afiados",
+      "source": "Durante uso de facas, cutelos e serras"
+    }
+  ],
+  "Fazendas, sítios e afins": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante trabalho em campo sob sol"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição solar direta em atividades rurais"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de tratores, roçadeiras e motores"
+    },
+    {
+      "name": "Vibração de corpo inteiro",
+      "source": "Durante condução de tratores e veículos em terrenos irregulares"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de roçadeiras e motosserras"
+    },
+    {
+      "name": "Organofosforado",
+      "source": "Durante preparo e aplicação de defensivos agrícolas quando aplicável"
+    },
+    {
+      "name": "Fungos, bactérias e vírus (trabalho com animais)",
+      "source": "Durante contato com fezes, urina, sangue e animais"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de sacos, ferramentas e produtos"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de tratores, roçadeiras e implementos"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de bombas, cercas e instalações elétricas em galpões"
+    }
+  ],
+  "Fábricas de rações e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante funcionamento de moendas, motores, exaustores e ventiladores"
+    },
+    {
+      "name": "Poeiras de grãos (milho, soja, algodão)",
+      "source": "Durante moagem, descarga, transferência e ensaque (poeira orgânica)"
+    },
+    {
+      "name": "Produtos de limpeza (desengraxantes, detergentes)",
+      "source": "Durante uso de desinfetantes e limpeza de equipamentos"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de sacos, caixas e ferramentas"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante empacotamento, inspeções e operação de linha"
+    },
+    {
+      "name": "Atmosfera inflamável e/ou explosiva",
+      "source": "Durante suspensão de poeira orgânica e presença de fontes de ignição quando aplicável"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de misturadores, transportadores e elevadores"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de painéis, motores e equipamentos industriais"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressores e linhas pressurizadas"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante moagem, trituração e manutenção com particulados"
+    }
+  ],
+  "Fábricas de blocos e afins": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante trabalho em áreas externas da planta"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição solar direta em pátio de produção"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de equipamentos e prensas na produção"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante operação de vibradores e ferramentas manuais"
+    },
+    {
+      "name": "Diesel",
+      "source": "Durante abastecimento e manuseio de combustível em equipamentos"
+    },
+    {
+      "name": "Poeira mineral (sílica)",
+      "source": "Durante manuseio de areia/cimento e processos com particulados minerais"
+    },
+    {
+      "name": "Cimento",
+      "source": "Durante manuseio de cimento/argamassa com poeira e contato com pele"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de sacos e blocos/moldes"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante produção contínua na linha"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação com correias, eixos e misturadores"
+    },
+    {
+      "name": "Queda de materiais",
+      "source": "Durante empilhamento de blocos e movimentação de ferramentas"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de painéis, motores e cabos em área industrial"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressores e reservatórios"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante mistura e prensagem de materiais"
+    }
+  ],
+  "Marmorarias e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante corte e polimento de rochas em máquinas"
+    },
+    {
+      "name": "Umidade",
+      "source": "Durante resfriamento de corte com água e piso molhado"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de lixadeiras e esmerilhadeiras"
+    },
+    {
+      "name": "Poeira mineral (sílica)",
+      "source": "Durante corte e polimento de granito/quartzito com geração de pó fino"
+    },
+    {
+      "name": "Vapores orgânicos (tintas / solventes / thinner)",
+      "source": "Durante uso de colas, seladores e limpadores"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de chapas e blocos"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante operação em bancadas de corte e polimento"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação com eixos, serras e motores expostos"
+    },
+    {
+      "name": "Queda de objetos pesados",
+      "source": "Durante armazenamento instável e transporte de blocos/chapas"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de máquinas com fiação danificada e painéis"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressores e linhas pneumáticas"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante corte e polimento com risco de estilhaços"
+    }
+  ],
+  "Mineração e afins": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante trabalho externo em áreas abertas"
+    },
+    {
+      "name": "Radiação não ionizante",
+      "source": "Durante exposição solar direta nas frentes de lavra"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de britadores, motores e perfuratrizes"
+    },
+    {
+      "name": "Umidade",
+      "source": "Durante atividades em lavras úmidas e ambientes subterrâneos"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de perfuratrizes e marteletes"
+    },
+    {
+      "name": "Poeira mineral (sílica)",
+      "source": "Durante perfuração, britagem e manuseio de rochas com pó"
+    },
+    {
+      "name": "Esforço físico",
+      "source": "Durante transporte manual e atividades intensas em campo"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de tubos, ferramentas e peças"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação com correias, britadores e equipamentos expostos"
+    },
+    {
+      "name": "Queda de objetos pesados",
+      "source": "Durante movimentação/armazenamento de rochas e peças pesadas"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação e manutenção de redes e equipamentos elétricos"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressores e tanques pressurizados"
+    },
+    {
+      "name": "Trabalho em altura",
+      "source": "Durante inspeções em taludes, plataformas e caminhões"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante perfuração, corte e britagem de rochas"
+    }
+  ],
+  "Laticínios e afins": [
+    {
+      "name": "Calor",
+      "source": "Durante operação de pasteurizadores, caldeiras e equipamentos térmicos"
+    },
+    {
+      "name": "Frio",
+      "source": "Durante permanência em câmaras e ambientes refrigerados"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de compressores, motores e agitadores"
+    },
+    {
+      "name": "Umidade",
+      "source": "Durante lavagens e condensação (ambiente molhado)"
+    },
+    {
+      "name": "Gases",
+      "source": "Durante operação/manutenção de sistemas de refrigeração (ex.: amônia) quando aplicável"
+    },
+    {
+      "name": "Produtos de limpeza (desengraxantes, detergentes)",
+      "source": "Durante limpeza CIP, uso de desinfetantes e sanitizantes"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de caixas, bombonas e materiais"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante operação de linha e inspeções"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante operação de misturadores, esteiras e bombas"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante operação de painéis, motores e bombas industriais"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante operação de caldeiras/compressores e vasos pressurizados"
+    },
+    {
+      "name": "Superfície aquecida",
+      "source": "Durante contato com tubulações e equipamentos térmicos"
+    }
+  ],
+  "Postos de combustíveis (frentista)": [
+    {
+      "name": "Diesel",
+      "source": "Durante abastecimento de caminhões e tanques"
+    },
+    {
+      "name": "Gasolina",
+      "source": "Durante abastecimento e manuseio de combustível na pista"
+    },
+    {
+      "name": "Óleos minerais",
+      "source": "Durante troca de óleo e contato com lubrificantes"
+    },
+    {
+      "name": "Óleo queimado",
+      "source": "Durante coleta/armazenamento temporário de óleo usado"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimento contínuo na pista"
+    },
+    {
+      "name": "Acidente de trânsito",
+      "source": "Durante circulação de veículos na pista e entregas/apoio"
+    },
+    {
+      "name": "Atmosfera inflamável e/ou explosiva",
+      "source": "Durante presença de vapores inflamáveis e fontes de ignição"
+    },
+    {
+      "name": "Líquidos inflamáveis",
+      "source": "Durante presença de tanques/combustíveis e operações de abastecimento"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante derrames e limpeza de pista com piso molhado"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso/instalações elétricas em bombas e equipamentos externos"
+    },
+    {
+      "name": "Sistemas pressurizados (linhas e/ou vasos de pressão)",
+      "source": "Durante uso de compressor/ar e sistemas pressurizados quando aplicável"
+    }
+  ],
+  "Veterinárias e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante ruídos de animais e uso de secadores/equipamentos quando aplicável"
+    },
+    {
+      "name": "Fungos, bactérias e vírus (trabalho com animais)",
+      "source": "Durante contato com animais, fluidos corporais e limpeza de recintos"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza e desinfecção de ambientes e manejo de resíduos"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante contenção e movimentação de animais e materiais"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante consultas, contenção e procedimentos"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de equipamentos elétricos e extensões em ambiente de atendimento"
+    },
+    {
+      "name": "Trabalho com perfurocortantes",
+      "source": "Durante aplicação de medicamentos, vacinas e procedimentos"
+    }
+  ],
+  "Funerárias e afins": [
+    {
+      "name": "Gases",
+      "source": "Durante uso de produtos químicos voláteis (ex.: formol/desinfetantes) quando aplicável"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante manejo de corpos, fluidos e limpeza/desinfecção de ambientes"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante movimentação de urnas, macas e volumes"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atendimentos e preparo/organização de ambientes"
+    },
+    {
+      "name": "Acidente de trânsito",
+      "source": "Durante transporte em rodovias/vias urbanas e deslocamentos frequentes"
+    }
+  ],
+  "Transportes e afins": [
+    {
+      "name": "Calor (natural)",
+      "source": "Durante permanência em áreas externas e pátios sob sol quando aplicável"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante exposição a ruídos de motor, tráfego e componentes do veículo"
+    },
+    {
+      "name": "Vibração de corpo inteiro",
+      "source": "Durante condução em estradas irregulares e suspensão ineficiente"
+    },
+    {
+      "name": "Esforço físico",
+      "source": "Durante atividades de carga/descarga e manuseio de volumes"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante carregamento e descarga manual quando aplicável"
+    },
+    {
+      "name": "Acidente de trânsito",
+      "source": "Durante direção em rodovias/tráfego urbano e gestão de rotas"
+    }
+  ],
+  "Escolas e afins": [
+    {
+      "name": "Calor",
+      "source": "Durante permanência em salas sem ventilação adequada"
+    },
+    {
+      "name": "Iluminação inadequada",
+      "source": "Durante aulas em ambientes com pouca iluminação/ofuscamento"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante atividades em sala, pátio e recreio"
+    },
+    {
+      "name": "Uso constante da voz",
+      "source": "Durante aulas expositivas e repetição sem amplificação"
+    },
+    {
+      "name": "Gás GLP",
+      "source": "Durante uso de cozinha escolar e instalações de botijão quando aplicável"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de tomadas, extensões e equipamentos elétricos em salas"
+    }
+  ],
+  "Manutenção residencial/predial e afins": [
+    {
+      "name": "Ruído",
+      "source": "Durante uso de marteletes, furadeiras, lixadeiras e ferramentas elétricas"
+    },
+    {
+      "name": "Vibração em mãos e braços",
+      "source": "Durante uso de ferramentas vibratórias"
+    },
+    {
+      "name": "Vapores orgânicos (tintas / solventes / thinner)",
+      "source": "Durante pintura e uso de solventes"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante manuseio de sacos, escadas e ferramentas"
+    },
+    {
+      "name": "Intervenção em sistemas energizados (até 600 V)",
+      "source": "Durante manutenção elétrica em baixa tensão e testes em painéis"
+    },
+    {
+      "name": "Intervenção em sistemas energizados (média e alta tensão)",
+      "source": "Durante atividades em média/alta tensão quando aplicável (subestações)"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante uso de serras, betoneiras e máquinas portáteis"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante trabalhos em áreas molhadas ou com entulho"
+    },
+    {
+      "name": "Queda de materiais",
+      "source": "Durante trabalho em altura com ferramentas e materiais"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante contato com instalações elétricas/cabos energizados em proximidade"
+    },
+    {
+      "name": "Trabalho em altura",
+      "source": "Durante manutenção em telhados, fachadas, postes e escadas"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante corte, demolição e lixamento"
+    }
+  ],
+  "Supermercados e afins": [
+    {
+      "name": "Frio",
+      "source": "Durante atividades em câmaras frias e ilhas de congelados"
+    },
+    {
+      "name": "Ruído",
+      "source": "Durante operação de compressores de refrigeração e equipamentos"
+    },
+    {
+      "name": "Iluminação inadequada",
+      "source": "Durante trabalho em áreas com pouca iluminação (estoque) ou ofuscamento"
+    },
+    {
+      "name": "Micro-organismos patogênicos",
+      "source": "Durante limpeza de banheiros e coleta de lixo"
+    },
+    {
+      "name": "Assento inadequado",
+      "source": "Durante uso de cadeira sem regulagem no caixa/administrativo"
+    },
+    {
+      "name": "Levantamento e transporte manual de cargas",
+      "source": "Durante reposição e movimentação de caixas e sacos"
+    },
+    {
+      "name": "Postura sentada",
+      "source": "Durante operação de caixa por períodos prolongados"
+    },
+    {
+      "name": "Trabalho de pé",
+      "source": "Durante reposição, atendimento e operação de caixa quando aplicável"
+    },
+    {
+      "name": "Partes móveis de máquinas e equipamentos",
+      "source": "Durante uso de esteiras, empacotadoras e fatiadores"
+    },
+    {
+      "name": "Piso escorregadio e/ou irregular",
+      "source": "Durante derrames de produtos e limpeza com piso molhado"
+    },
+    {
+      "name": "Queda de objetos pesados",
+      "source": "Durante movimentação de paletes e empilhamento de produtos"
+    },
+    {
+      "name": "Sistema energizado/instalação elétrica/cabos elétricos energizados",
+      "source": "Durante uso de painéis, tomadas e extensões em áreas de vendas/estoque"
+    },
+    {
+      "name": "Projeção de partículas",
+      "source": "Durante corte/empacotamento e uso de máquinas"
+    },
+    {
+      "name": "Objetos afiados",
+      "source": "Durante uso de facas/fatiadores (acougue) e abertura de embalagens"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "code": "RAMO001",
+    "name": "Administrativos"
+  },
+  {
+    "code": "RAMO002",
+    "name": "Lojas de roupas e afins"
+  },
+  {
+    "code": "RAMO003",
+    "name": "Restaurantes e cozinhas industriais"
+  },
+  {
+    "code": "RAMO004",
+    "name": "Hospitalares e de saúde"
+  },
+  {
+    "code": "RAMO005",
+    "name": "Farmácias e estabelecimentos de saúde"
+  },
+  {
+    "code": "RAMO006",
+    "name": "Laboratórios de análises clínicas"
+  },
+  {
+    "code": "RAMO007",
+    "name": "Consultórios de odontologia"
+  },
+  {
+    "code": "RAMO008",
+    "name": "Gesseiros e afins"
+  },
+  {
+    "code": "RAMO009",
+    "name": "Restaurantes de praia (garçons/atendentes/bartender)"
+  },
+  {
+    "code": "RAMO010",
+    "name": "Construção, obras e afins"
+  },
+  {
+    "code": "RAMO011",
+    "name": "Distribuidora de gás e afins"
+  },
+  {
+    "code": "RAMO012",
+    "name": "Oficinas, serralherias, tornearias e afins"
+  },
+  {
+    "code": "RAMO013",
+    "name": "Serraria, marcenaria e afins"
+  },
+  {
+    "code": "RAMO014",
+    "name": "Lavanderias industriais e afins"
+  },
+  {
+    "code": "RAMO015",
+    "name": "Instalação de cabos (internet/telecom)"
+  },
+  {
+    "code": "RAMO016",
+    "name": "Padarias, panificação e afins"
+  },
+  {
+    "code": "RAMO017",
+    "name": "Açougue e afins"
+  },
+  {
+    "code": "RAMO018",
+    "name": "Fazendas, sítios e afins"
+  },
+  {
+    "code": "RAMO019",
+    "name": "Fábricas de rações e afins"
+  },
+  {
+    "code": "RAMO020",
+    "name": "Fábricas de blocos e afins"
+  },
+  {
+    "code": "RAMO021",
+    "name": "Marmorarias e afins"
+  },
+  {
+    "code": "RAMO022",
+    "name": "Mineração e afins"
+  },
+  {
+    "code": "RAMO023",
+    "name": "Laticínios e afins"
+  },
+  {
+    "code": "RAMO024",
+    "name": "Postos de combustíveis (frentista)"
+  },
+  {
+    "code": "RAMO025",
+    "name": "Veterinárias e afins"
+  },
+  {
+    "code": "RAMO026",
+    "name": "Funerárias e afins"
+  },
+  {
+    "code": "RAMO027",
+    "name": "Transportes e afins"
+  },
+  {
+    "code": "RAMO028",
+    "name": "Escolas e afins"
+  },
+  {
+    "code": "RAMO029",
+    "name": "Manutenção residencial/predial e afins"
+  },
+  {
+    "code": "RAMO030",
+    "name": "Supermercados e afins"
+  }
+]

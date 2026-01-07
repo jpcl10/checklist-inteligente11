@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checklist Inteligente • Upload</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-start:#0f172a;
+      --bg-end:#1e1b4b;
+      --primary:#6366f1;
+      --accent:#22d3ee;
+      --card:rgba(255,255,255,0.08);
+      --border:rgba(255,255,255,0.15);
+      --text:#f8fafc;
+      --muted:#c7d2fe;
+      --radius:16px;
+      --transition:0.25s ease;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Inter',system-ui,sans-serif}
+
+    body{
+      min-height:100vh;
+      background:radial-gradient(circle at top,#1e1b4b 0%,var(--bg-start) 45%,#020617 100%);
+      color:var(--text);
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:24px 48px;
+    }
+
+    header h1{
+      font-size:1.3rem;
+      font-weight:600;
+    }
+
+    header h1 span{
+      font-size:0.85rem;
+      font-weight:400;
+      color:var(--muted);
+      margin-left:6px;
+    }
+
+    header .nav button{
+      background:rgba(255,255,255,0.1);
+      border:1px solid var(--border);
+      color:var(--text);
+      padding:8px 14px;
+      border-radius:10px;
+      cursor:pointer;
+      transition:var(--transition);
+    }
+
+    header .nav button:hover{
+      background:rgba(255,255,255,0.18);
+    }
+
+    .steps{
+      display:flex;
+      gap:8px;
+      padding:0 48px 24px;
+      flex-wrap:wrap;
+    }
+
+    .step{
+      padding:8px 14px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid var(--border);
+      font-size:0.8rem;
+    }
+
+    main{
+      max-width:1100px;
+      margin:0 auto;
+      padding:24px 32px 64px;
+      display:grid;
+      gap:28px;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:28px;
+      backdrop-filter:blur(18px);
+      box-shadow:0 20px 50px rgba(0,0,0,0.45);
+    }
+
+    .card h2{
+      font-size:1.4rem;
+      margin-bottom:6px;
+    }
+
+    .card p{
+      font-size:0.9rem;
+      color:var(--muted);
+      margin-bottom:20px;
+    }
+
+    .upload-area{
+      border:2px dashed rgba(255,255,255,0.25);
+      border-radius:14px;
+      padding:32px;
+      text-align:center;
+      transition:var(--transition);
+    }
+
+    .upload-area:hover{
+      border-color:var(--accent);
+      background:rgba(255,255,255,0.05);
+    }
+
+    .upload-area button{
+      margin-top:14px;
+      padding:12px 18px;
+      border:none;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      color:#020617;
+      font-weight:600;
+      cursor:pointer;
+    }
+
+    .divider{
+      text-align:center;
+      font-size:0.75rem;
+      color:var(--muted);
+      letter-spacing:0.15em;
+      margin:8px 0;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+    }
+
+    label{
+      font-size:0.8rem;
+      color:var(--muted);
+      display:block;
+      margin-bottom:6px;
+    }
+
+    input{
+      width:100%;
+      padding:14px 16px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      background:rgba(2,6,23,0.6);
+      color:var(--text);
+    }
+
+    input:focus{
+      outline:none;
+      border-color:var(--primary);
+      box-shadow:0 0 0 3px rgba(99,102,241,0.25);
+    }
+
+    .chips{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-top:8px;
+    }
+
+    .chip{
+      padding:6px 12px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.12);
+      font-size:0.75rem;
+    }
+
+    .actions{
+      display:flex;
+      justify-content:flex-end;
+      gap:12px;
+      margin-top:16px;
+    }
+
+    .actions button{
+      padding:12px 20px;
+      border-radius:12px;
+      border:none;
+      font-weight:600;
+      cursor:pointer;
+    }
+
+    .secondary{
+      background:rgba(255,255,255,0.1);
+      color:var(--text);
+    }
+
+    .primary{
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      color:#020617;
+    }
+
+    footer{
+      text-align:center;
+      font-size:0.75rem;
+      color:#94a3b8;
+      padding:24px;
+    }
+
+    @media(max-width:900px){
+      .grid{grid-template-columns:1fr}
+      header, .steps{padding:24px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Checklist Inteligente <span>IA Assistida</span></h1>
+  <div class="nav">
+    <button>Voltar</button>
+    <button>Avançar</button>
+  </div>
+</header>
+
+<div class="steps">
+  <div class="step">Upload</div>
+  <div class="step">Empresa</div>
+  <div class="step">Setores</div>
+  <div class="step">Funções</div>
+  <div class="step">Perigos</div>
+  <div class="step">Controles</div>
+  <div class="step">Trabalhadores</div>
+  <div class="step">Revisão</div>
+  <div class="step">Relatório</div>
+</div>
+
+<main>
+
+  <section class="card">
+    <h2>Upload inteligente</h2>
+    <p>Envie um PDF ou dite os dados para preenchimento automático via IA.</p>
+
+    <div class="upload-area">
+      <p>Arraste seu PDF aqui ou selecione no botão abaixo</p>
+      <button>Selecionar PDF</button>
+    </div>
+
+    <div class="divider">OU</div>
+
+    <div class="upload-area">
+      <p>Dite os dados da empresa, setores e funções</p>
+      <button>Ditar dados (voz)</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Preenchimento manual</h2>
+    <p>Informe os dados iniciais da empresa.</p>
+
+    <div class="grid">
+      <div>
+        <label>Nome da empresa</label>
+        <input placeholder="Ex: Construtora Exemplo Ltda" />
+      </div>
+      <div>
+        <label>Código</label>
+        <input placeholder="Ex: C-2024-001" />
+      </div>
+    </div>
+
+    <label style="margin-top:16px">Setores sugeridos</label>
+    <div class="chips">
+      <div class="chip">Administrativo</div>
+      <div class="chip">Operações</div>
+      <div class="chip">Comercial</div>
+    </div>
+
+    <div class="actions">
+      <button class="secondary">Usar dados manuais</button>
+      <button class="primary">Continuar</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2025 Checklist Inteligente • Automação e IA aplicada à segurança do trabalho
+</footer>
+
+</body>
+</html>

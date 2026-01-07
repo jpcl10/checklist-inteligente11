@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    container_name: checklist-inteligente
+    restart: always
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./server/audit.log.json:/app/server/audit.log.json
+      - ./server/ops.log.json:/app/server/ops.log.json
+      # Add other persistent files if needed
+    environment:
+      - NODE_ENV=production
+      - PORT=4000
+      - JWT_SECRET=change_this_to_a_secure_random_string
+      - GEMINI_API_KEY=${GEMINI_API_KEY}

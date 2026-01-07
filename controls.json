@@ -1,0 +1,459 @@
+{
+  "Calor": [
+    "Ventilação/exaustão adequada no ambiente",
+    "Isolamento térmico/barreiras em superfícies quentes quando aplicável",
+    "Pausas programadas para recuperação térmica",
+    "Água potável disponível em pontos acessíveis",
+    "Luvas térmicas quando aplicável"
+  ],
+  "Calor (natural)": [
+    "Áreas de sombra/cobertura para descanso em atividades externas",
+    "Pausas programadas e orientação para hidratação",
+    "Organização de atividades para evitar horários de maior insolação quando possível",
+    "Proteção solar (protetor/boné/chapéu) disponível e utilizada quando aplicável"
+  ],
+  "Radiação ionizante (RX)": [
+    "Sala/cabine com blindagem adequada e sinalização de operação",
+    "Controle de acesso e procedimentos de radioproteção implementados",
+    "Dosimetria individual quando aplicável",
+    "Avental de chumbo e protetor de tireoide quando aplicável"
+  ],
+  "Radiação não ionizante": [
+    "Barreiras/cortinas/anteparos de proteção quando aplicável (ex.: solda)",
+    "Delimitação e sinalização da área de exposição",
+    "Procedimentos e treinamento para operação segura",
+    "Proteção ocular/facial compatível com o processo (filtro adequado)"
+  ],
+  "Frio": [
+    "Cortina de ar/vedação e controle de temperatura em câmaras frias quando aplicável",
+    "Controle do tempo de permanência e pausas em ambiente aquecido",
+    "Procedimento de acesso/entrada/saída para câmaras frias quando aplicável",
+    "Vestimentas térmicas (jaqueta/luvas) disponíveis e utilizadas quando aplicável"
+  ],
+  "Ruído": [
+    "Enclausuramento/barreiras acústicas em fontes ruidosas quando aplicável",
+    "Programa de Conservação Auditiva (PCA) implementado quando aplicável",
+    "Manutenção preventiva dos equipamentos para redução de ruído",
+    "Sinalização de áreas com necessidade de uso de protetor auditivo",
+    "Protetor auditivo adequado (plug/concha) com CA válido, disponível e utilizado"
+  ],
+  "Ruído (head-fone)": [
+    "Headset com limitador/controle de volume quando aplicável",
+    "Ambiente com controle de ruído de fundo quando aplicável",
+    "Política de volume máximo e orientações de uso",
+    "Pausas/rodízio em atendimentos com uso contínuo de headset"
+  ],
+  "Umidade": [
+    "Drenagem/ralos e ventilação adequados para evitar acúmulo de água",
+    "Piso antiderrapante em áreas molhadas quando aplicável",
+    "Rotina de limpeza e secagem do piso (evitar permanência molhada)",
+    "Botas/luvas impermeáveis quando aplicável"
+  ],
+  "Vibração de corpo inteiro": [
+    "Assento com suspensão/amortecimento em máquinas/veículos quando aplicável",
+    "Manutenção preventiva de suspensão/pneus e condições de rodagem",
+    "Controle de tempo de operação e pausas/rodízio",
+    "Rotas/velocidade ajustadas para reduzir trepidação quando aplicável"
+  ],
+  "Vibração em mãos e braços": [
+    "Ferramentas com sistema antivibração quando aplicável",
+    "Limite de tempo de uso e rodízio de tarefas",
+    "Manutenção/balanceamento de acessórios (discos, brocas)",
+    "Luvas antivibração quando aplicável"
+  ],
+  "Laser": [
+    "Barreiras/enclausuramento e intertravamentos (interlocks) quando aplicável",
+    "Delimitação e sinalização da área de laser",
+    "Procedimentos e treinamento para operação segura",
+    "Óculos de proteção específicos para o comprimento de onda do laser quando aplicável"
+  ],
+  "Iluminação inadequada": [
+    "Iluminação (luminárias) suficiente e distribuída de forma uniforme no posto",
+    "Iluminação de emergência onde aplicável",
+    "Manutenção/limpeza periódica de luminárias e substituição de lâmpadas",
+    "Layout do posto ajustado para reduzir sombras/ofuscamento/reflexos"
+  ],
+  "Diesel": [
+    "Ventilação adequada no local de uso/manuseio",
+    "Rótulos e FISPQ disponíveis para consulta",
+    "Armazenamento em recipientes adequados e identificados",
+    "Luvas nitrílicas/borracha e óculos quando houver risco de respingo"
+  ],
+  "Gasolina": [
+    "Armazenamento em recipientes aprovados, fechados e em local ventilado",
+    "Controle de fontes de ignição (proibição de fumar/faíscas)",
+    "Extintor compatível e sinalização de inflamáveis",
+    "Luvas nitrílicas e óculos; respirador para vapores orgânicos quando aplicável"
+  ],
+  "Óleos minerais": [
+    "Bandejas/recipientes para contenção de vazamentos e limpeza adequada",
+    "Higiene das mãos e proibição de comer/beber no posto de trabalho",
+    "Rótulos/FISPQ disponíveis e armazenamento adequado",
+    "Luvas nitrílicas/borracha e creme protetor para pele quando aplicável"
+  ],
+  "Óleo queimado": [
+    "Recipientes fechados e resistentes para armazenamento temporário do óleo usado",
+    "Rotulagem e segregação do resíduo para destinação adequada",
+    "Procedimento para troca de óleo/limpeza sem contato direto com a pele",
+    "Luvas nitrílicas/borracha e óculos quando houver risco de respingo"
+  ],
+  "Fumos metálicos": [
+    "Exaustão localizada no ponto de solda/corte quando aplicável",
+    "Ventilação geral adequada no ambiente de soldagem",
+    "Procedimentos e treinamento de soldagem segura",
+    "Respirador adequado para fumos metálicos quando aplicável"
+  ],
+  "Poeira mineral (sílica)": [
+    "Corte úmido/aspersão de água para reduzir geração de poeira quando aplicável",
+    "Aspiração/exaustão local em fontes geradoras de poeira quando aplicável",
+    "Limpeza úmida/aspiração (evitar varrição a seco)",
+    "Respirador PFF2/PFF3 e óculos de proteção quando aplicável"
+  ],
+  "Névoas": [
+    "Ventilação/exaustão adequada no ponto de geração de névoa quando aplicável",
+    "Manutenção de equipamentos/processos que geram névoa (ex.: lubrificação, atomização)",
+    "Rótulos e FISPQ disponíveis para consulta",
+    "Respirador adequado e óculos quando aplicável"
+  ],
+  "Vapores orgânicos (tintas / solventes / thinner)": [
+    "Ventilação/exaustão adequada no local de pintura/limpeza com solventes",
+    "Armazenamento adequado e controlado de inflamáveis (local ventilado/identificado)",
+    "Rótulos e FISPQ disponíveis e procedimentos de diluição/manuseio",
+    "Respirador para vapores orgânicos, luvas nitrílicas e óculos quando aplicável"
+  ],
+  "Cimento": [
+    "Ventilação adequada e medidas para reduzir poeira na preparação/manuseio",
+    "Limpeza úmida/controle de poeira (evitar varrição a seco)",
+    "Ponto para lavagem de mãos e higiene após manuseio",
+    "Luvas, óculos e máscara PFF2 quando aplicável"
+  ],
+  "Carvão vegetal": [
+    "Ventilação/exaustão adequada em locais com queima e fumaça",
+    "Armazenamento seco e organização para reduzir poeira/partículas",
+    "Limpeza adequada (preferir métodos úmidos/aspiração)",
+    "Respirador PFF2 e óculos de proteção quando aplicável"
+  ],
+  "Organofosforado": [
+    "Local de armazenamento ventilado, trancado e sinalizado para agrotóxicos",
+    "FISPQ/bula disponível e procedimentos de preparação/aplicação",
+    "Treinamento específico para manuseio e emergências (derramamento/intoxicação)",
+    "EPI completo conforme rótulo/FISPQ (luvas, máscara, óculos, vestimenta)"
+  ],
+  "Poeira de madeira": [
+    "Sistema de exaustão/aspiração de pó instalado nas máquinas quando aplicável",
+    "Limpeza por aspiração (evitar varrição a seco) e organização do ambiente",
+    "Manutenção dos sistemas de exaustão e filtros",
+    "Respirador PFF2 e óculos de proteção quando aplicável"
+  ],
+  "Poeiras de grãos (milho, soja, algodão)": [
+    "Ventilação/exaustão e/ou aspiração em pontos de descarga/transferência",
+    "Limpeza adequada (evitar acúmulo de poeira) e organização do ambiente",
+    "Controle de fontes de ignição quando aplicável (poeira orgânica)",
+    "Respirador PFF2 e óculos de proteção quando aplicável"
+  ],
+  "Gases": [
+    "Ventilação adequada e, quando aplicável, detecção de vazamento",
+    "Armazenamento seguro de cilindros (fixação, proteção de válvulas) quando aplicável",
+    "Procedimentos de manuseio e inspeção de mangueiras/reguladores quando aplicável",
+    "EPIs adequados conforme o gás e a atividade (óculos/luvas/respirador) quando aplicável"
+  ],
+  "Produtos de limpeza (desengraxantes, detergentes)": [
+    "Ventilação adequada no local de uso",
+    "Rótulos e FISPQ disponíveis; diluição conforme fabricante",
+    "Armazenamento identificado e segregação quando necessário (ex.: não misturar com outros)",
+    "Luvas e óculos quando houver risco de respingo"
+  ],
+  "Fungos, bactérias e vírus (coleta e industrialização do lixo)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Segregação, acondicionamento e transporte de resíduos conforme rotina definida",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Fungos, bactérias e vírus (contato com pacientes)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Rotina de precauções padrão e, quando aplicável, isolamento",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Fungos, bactérias e vírus (esvaziamento de biodigestores)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Fungos, bactérias e vírus (home care)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Rotina de precauções padrão e, quando aplicável, isolamento",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Fungos, bactérias e vírus (trabalho com animais)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Fungos, bactérias e vírus (galerias, fossas e tanques de esgoto)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Ventilação e controle de acesso em áreas de saneamento quando aplicável",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Fungos, bactérias e vírus (trabalho em laboratórios)": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Bancadas e barreiras/bioproteção conforme tipo de manipulação quando aplicável",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Micro-organismos patogênicos": [
+    "Pontos para lavagem de mãos, sabonete e papel toalha disponíveis",
+    "Procedimentos de limpeza/desinfecção e gestão de resíduos implementados",
+    "Treinamentos sobre riscos biológicos e condutas de higiene",
+    "Luvas, máscara e óculos conforme atividade, disponíveis e utilizados"
+  ],
+  "Assento inadequado": [
+    "Cadeira/assento ajustável e em boas condições (altura/encosto)",
+    "Posto de trabalho compatível (mesa/altura/apoio)",
+    "Orientação de ajuste do posto e pausas programadas",
+    "Alternância de postura (sentar/levantar) quando aplicável"
+  ],
+  "Cadência do trabalho imposta por equipamento": [
+    "Adequação do layout para reduzir movimentos desnecessários",
+    "Ritmo/cadência ajustados para não impor esforço contínuo",
+    "Rodízio de tarefas e pausas programadas",
+    "Dimensionamento adequado de equipe para demanda"
+  ],
+  "Encosto do assento inadequado ou ausente": [
+    "Cadeira/assento ajustável e em boas condições (altura/encosto)",
+    "Posto de trabalho compatível (mesa/altura/apoio)",
+    "Orientação de ajuste do posto e pausas programadas",
+    "Alternância de postura (sentar/levantar) quando aplicável"
+  ],
+  "Esforço físico": [
+    "Meios mecânicos/auxiliares para reduzir esforço quando aplicável",
+    "Treinamento de técnicas de trabalho e ergonomia",
+    "Rodízio de tarefas e pausas programadas",
+    "Organização do posto para minimizar postura forçada"
+  ],
+  "Levantamento e transporte manual de cargas": [
+    "Carrinhos/paleteiras/meios auxiliares de movimentação disponíveis",
+    "Procedimento e orientação de técnica de levantamento e limites de carga",
+    "Rodízio de tarefas e pausas para recuperação",
+    "Luvas de proteção e calçado adequado quando aplicável"
+  ],
+  "Monotonia": [
+    "Ajustes no posto para conforto e organização",
+    "Rodízio de tarefas e variação de atividades",
+    "Pausas programadas para descanso",
+    "Metas/rotina organizadas para reduzir repetitividade mental"
+  ],
+  "Movimento repetitivo": [
+    "Ferramentas/ajustes de posto para reduzir esforço repetitivo",
+    "Altura/alcance do posto ajustados (evitar elevação de braços)",
+    "Pausas programadas (micro-pausas) e rodízio de tarefas",
+    "Treinamento de método de trabalho e postura"
+  ],
+  "Postura sentada": [
+    "Cadeira e mesa ajustáveis e suporte de monitor quando aplicável",
+    "Apoio para os pés quando necessário",
+    "Pausas regulares e alternância de postura",
+    "Orientação ergonômica do posto (NR-17)"
+  ],
+  "Repetição continuada de movimentos das mãos e braços": [
+    "Ferramentas/ajustes de posto para reduzir esforço repetitivo",
+    "Altura/alcance do posto ajustados (evitar elevação de braços)",
+    "Pausas programadas (micro-pausas) e rodízio de tarefas",
+    "Treinamento de método de trabalho e postura"
+  ],
+  "Trabalho com teclado ou dispositivos de entrada": [
+    "Teclado/mouse adequados e posicionados corretamente",
+    "Suporte/altura de monitor adequada para evitar flexão cervical",
+    "Pausas regulares e rodízio em atividades repetitivas",
+    "Orientação ergonômica do posto (ajustes e postura)"
+  ],
+  "Trabalho de pé": [
+    "Tapete anti-fadiga e/ou banco de apoio para alternância de postura",
+    "Pausas e rodízio para reduzir permanência contínua em pé",
+    "Organização do posto para reduzir deslocamentos desnecessários",
+    "Calçado adequado conforme atividade quando aplicável"
+  ],
+  "Trabalho noturno": [
+    "Iluminação adequada para atividades noturnas",
+    "Escala e limites de jornada definidos (gestão de fadiga)",
+    "Pausas e local de descanso adequado",
+    "Acompanhamento de saúde conforme rotina ocupacional"
+  ],
+  "Trabalho sem pausas pré-definidas para descanso": [
+    "Adequação do posto para reduzir fadiga",
+    "Pausas pré-definidas e registradas na rotina de trabalho",
+    "Rodízio de atividades para recuperação",
+    "Dimensionamento de equipe para permitir pausas"
+  ],
+  "Uso constante da voz": [
+    "Ambiente com controle de ruído e, quando aplicável, amplificação de voz",
+    "Pausas vocais e rodízio em atendimentos",
+    "Hidratação disponível durante a jornada",
+    "Orientação sobre cuidados com a voz"
+  ],
+  "Acidente de trânsito": [
+    "Manutenção preventiva de veículos (freios, pneus, iluminação) registrada",
+    "Treinamento/qualificação e regras de direção segura para condutores",
+    "Plano de rotas e gestão de jornada (evitar fadiga)",
+    "Cinto de segurança disponível e utilizado"
+  ],
+  "Atmosfera inflamável e/ou explosiva": [
+    "Ventilação adequada e eliminação de acúmulo de vapores/poeiras quando aplicável",
+    "Instalações elétricas/equipamentos adequados para área classificada quando aplicável",
+    "Controle de fontes de ignição e procedimentos para áreas de risco",
+    "Estudo/critério de área classificada quando aplicável"
+  ],
+  "Gás GLP": [
+    "Armazenamento de cilindros em local ventilado, fixados e protegidos",
+    "Extintor compatível e acessível",
+    "Inspeção periódica de mangueiras/reguladores e testes de vazamento",
+    "Sinalização e controle de fontes de ignição"
+  ],
+  "Intervenção em sistemas energizados (até 600 V)": [
+    "Barreiras, sinalização e isolamento da área durante intervenção",
+    "Procedimento de bloqueio e etiquetagem (LOTO) e teste de ausência de tensão",
+    "Trabalhadores autorizados/treinados conforme NR-10",
+    "EPIs e ferramentas isoladas compatíveis com a intervenção"
+  ],
+  "Intervenção em sistemas energizados (média e alta tensão)": [
+    "Isolamento físico, sinalização e controle de acesso à área",
+    "Procedimentos formais de desligamento, aterramento temporário e liberação de serviço",
+    "Equipe especializada e autorizada (NR-10 SEP) quando aplicável",
+    "EPIs específicos para SEP (vestimenta anti-chama, luvas, capacete, etc.) quando aplicável"
+  ],
+  "Líquidos inflamáveis": [
+    "Armazenamento em local ventilado e recipientes adequados/fechados",
+    "Extintores compatíveis acessíveis e dentro da validade",
+    "Controle de fontes de ignição e procedimentos seguros de manuseio",
+    "Sinalização de inflamáveis e treinamento básico de resposta a derrames"
+  ],
+  "Máquina com movimento linear vertical (elevador)": [
+    "Dispositivos de segurança/limites de curso e proteções funcionando",
+    "Manutenção preventiva e inspeções com registros",
+    "Controle de acesso e sinalização de risco na área",
+    "Uso de EPIs conforme atividade (capacete, calçado) quando aplicável"
+  ],
+  "Partes móveis de máquinas e equipamentos": [
+    "Proteções físicas/guardas instaladas e íntegras nas partes móveis",
+    "Dispositivo de parada de emergência (quando aplicável) operacional",
+    "Procedimentos de operação e manutenção segura (incluindo bloqueio)",
+    "Manutenção preventiva/inspeções registradas"
+  ],
+  "Máquinas e/ou equipamentos rotativos": [
+    "Proteções e carenagens instaladas em partes rotativas (eixos, polias, acoplamentos)",
+    "Parada de emergência (quando aplicável) operacional",
+    "Procedimentos de operação segura e treinamento do operador",
+    "Óculos/luvas/calçado conforme atividade (evitar luvas soltas em rotativos)"
+  ],
+  "Piso escorregadio e/ou irregular": [
+    "Piso antiderrapante e correção de desníveis/irregularidades",
+    "Rotina de limpeza e secagem; sinalização de piso molhado",
+    "Organização para evitar obstáculos e passagens obstruídas",
+    "Calçado apropriado com solado antiderrapante quando aplicável"
+  ],
+  "Queda de materiais": [
+    "Rodapés/telas/redes de proteção em áreas elevadas quando aplicável",
+    "Exclusão/sinalização de áreas abaixo de içamentos ou trabalhos em altura",
+    "Armazenagem adequada e amarração de materiais",
+    "Uso de capacete de segurança quando aplicável"
+  ],
+  "Arestas cortantes": [
+    "Proteções/capas e eliminação de rebarbas (acabamento) quando aplicável",
+    "Procedimentos de manuseio seguro e organização de ferramentas",
+    "Luvas anticorte quando aplicável",
+    "Óculos de proteção quando houver risco associado"
+  ],
+  "Queda de objetos nos pés": [
+    "Organização/armazenagem para evitar queda e rolagem de objetos",
+    "Procedimentos de manuseio e empilhamento seguro",
+    "Delimitação de áreas de movimentação de cargas quando aplicável",
+    "Calçado de segurança com biqueira (quando aplicável)"
+  ],
+  "Queda de objetos pesados": [
+    "Prateleiras/estruturas adequadas e contenção para cargas pesadas",
+    "Procedimentos de movimentação (uso de carrinhos/empilhadeira quando aplicável)",
+    "Treinamento de movimentação de cargas e limites de empilhamento",
+    "Calçado de segurança e capacete quando aplicável"
+  ],
+  "Sistema energizado/instalação elétrica/cabos elétricos energizados": [
+    "Quadros elétricos fechados, identificados e com proteção adequada",
+    "Proteções (disjuntores/DR) e aterramento em condições quando aplicável",
+    "Inspeções periódicas e correção de improvisos/fiações expostas",
+    "Procedimentos de segurança elétrica e treinamento quando aplicável"
+  ],
+  "Sistemas pressurizados (linhas e/ou vasos de pressão)": [
+    "Dispositivo de alívio de pressão (válvula de segurança) instalado e funcional quando aplicável",
+    "Inspeções/manutenção e registros conforme NR-13 quando aplicável",
+    "Procedimentos de operação segura e isolamento para manutenção",
+    "Óculos/luvas/vestimenta conforme fluido e atividade quando aplicável"
+  ],
+  "Trabalho em altura": [
+    "Guarda-corpo/rodapé/linha de vida ou proteção coletiva equivalente quando aplicável",
+    "Planejamento/Permissão de Trabalho e análise de risco antes da execução",
+    "Treinamento NR-35 e autorização para trabalhadores expostos",
+    "Cinturão tipo paraquedista com talabarte/absorvedor e capacete com jugular quando aplicável"
+  ],
+  "Partículas volantes": [
+    "Proteções/carenagens e anteparos em pontos de geração de partículas",
+    "Inspeção e manutenção de ferramentas/acessórios (discos, brocas)",
+    "Isolamento/sinalização da área para terceiros",
+    "Óculos de proteção ou face shield quando aplicável"
+  ],
+  "Projeção de partículas": [
+    "Proteções/escudos e dispositivos de contenção de projeção quando aplicável",
+    "Manutenção e uso correto de ferramentas e acessórios",
+    "Sinalização/isolamento da área de trabalho",
+    "Óculos de proteção/face shield quando aplicável"
+  ],
+  "Equipamento de elevação": [
+    "Equipamento com inspeções e manutenção com registros (cabos, ganchos, limitadores)",
+    "Operador treinado/autorizado e check-list diário quando aplicável",
+    "Acessórios de içamento certificados e dentro da capacidade",
+    "Área isolada e comunicação durante içamentos"
+  ],
+  "Componentes mecânicos aquecidos": [
+    "Proteções/isolamento de partes aquecidas quando aplicável",
+    "Sinalização de superfície quente e controle de acesso quando aplicável",
+    "Manutenção preventiva para evitar superaquecimento",
+    "Luvas térmicas e proteção adequada quando aplicável"
+  ],
+  "Superfície aquecida": [
+    "Isolamento térmico/proteções que evitem contato acidental",
+    "Sinalização de perigo de queimadura",
+    "Procedimentos de operação segura (ex.: aguardar resfriamento)",
+    "Luvas térmicas e proteção adequada quando aplicável"
+  ],
+  "Objetos afiados": [
+    "Armazenamento seguro e organização (capas/porta-ferramentas)",
+    "Procedimento de manuseio seguro e descarte/afiação adequados",
+    "Luvas anticorte quando aplicável",
+    "Óculos de proteção quando aplicável"
+  ],
+  "Trabalho com perfurocortantes": [
+    "Coletores rígidos para perfurocortantes disponíveis e utilizados",
+    "Procedimentos de descarte e proibição de reencapar agulhas quando aplicável",
+    "Treinamento sobre manuseio e condutas após acidente",
+    "Luvas e óculos conforme atividade quando aplicável"
+  ],
+  "Farpa de madeira": [
+    "Lixamento/acabamento adequado de peças quando aplicável",
+    "Procedimento de manuseio de madeira e inspeção/remoção de farpas",
+    "Organização e limpeza do local para evitar lascas soltas",
+    "Luvas de proteção adequadas"
+  ],
+  "Equipamento industrial autopropelido": [
+    "Sinal sonoro e/ou alarme de ré e iluminação de segurança funcionando",
+    "Operador treinado/autorizado e check-list de operação",
+    "Plano de tráfego interno (rotas, pedestres, velocidade) quando aplicável",
+    "Cinto de segurança e EPIs conforme atividade quando aplicável"
+  ]
+}
