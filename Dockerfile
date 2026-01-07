@@ -2,7 +2,7 @@ FROM node:20-alpine
 
 WORKDIR /app
 
-# Install dependencies first (caching)
+# Install dependencies
 COPY package.json package-lock.json ./
 RUN npm ci
 
@@ -12,7 +12,7 @@ COPY . .
 # Build frontend
 RUN npm run build
 
-# Environment setup
+# Environment setup (Runtime only)
 ENV NODE_ENV=production
 ENV PORT=4000
 ENV STORAGE_DIR=/app/storage

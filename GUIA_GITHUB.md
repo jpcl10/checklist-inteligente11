@@ -50,8 +50,9 @@ git branch -M main
 # 5. Conectar com o GitHub
 # COPIE o comando que o GitHub te mostrou na página do repositório criado.
 # Será algo parecido com:
-git remote add origin https://github.com/SEU_USUARIO/checklist-inteligente.git
-
+git remote add origin https://github.com/jpcl10/checklist-inteligente1.git
+https://github.com/jpcl10/checklist-inteligente.git
+https://github.com/jpcl10/checklist-inteligente1.git
 # 6. Enviar os arquivos
 git push -u origin main
 ```
@@ -64,7 +65,7 @@ Agora que o código está no GitHub:
 
 1.  Vá no seu **Easypanel**.
 2.  Crie o App.
-3.  Em **Source**, coloque o link do repositório (ex: `https://github.com/SEU_USUARIO/checklist-inteligente`).
+3.  Em **Source**, coloque o link do repositório (ex: `https://github.com/jpcl10/checklist-inteligente1.git`).
 4.  Se o repositório for **Privado**, você precisará gerar um "Token" no GitHub ou conectar sua conta do GitHub ao Easypanel (geralmente ele pede isso na hora).
 
 ---
