@@ -99,6 +99,15 @@ const users = {
     tenantId: 'default',
   },
 };
+
+if (process.env.ADMIN_PASSWORD) {
+  const salt = crypto.randomBytes(16).toString('hex');
+  const hash = hashPassword(process.env.ADMIN_PASSWORD, salt);
+  users.admin.passwordSalt = salt;
+  users.admin.passwordHash = hash;
+  console.log('🔒 Admin password overridden by environment variable');
+}
+
 const _rlBuckets = new Map();
 function rateLimitFor(key) {
   return (req, res, next) => {

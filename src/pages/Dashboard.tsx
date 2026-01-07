@@ -36,19 +36,22 @@ export default function Dashboard() {
 
   return (
     <div className="min-h-screen font-sans pb-10">
-      <header className="flex justify-between items-center px-6 py-6 md:px-12">
-        <h1 className="text-[1.3rem] font-semibold text-app-text">
-          Checklist Inteligente <span className="text-[0.85rem] font-normal text-app-muted ml-1.5">IA Assistida</span>
+      <header className="flex flex-col md:flex-row justify-between items-center px-4 py-4 md:px-12 gap-4">
+        <h1 className="text-xl md:text-2xl font-semibold text-app-text text-center md:text-left">
+          Checklist Inteligente{' '}
+          <span className="text-sm font-normal text-app-muted ml-1.5 inline-block">
+            IA Assistida
+          </span>
         </h1>
-        <div className="flex items-center gap-2 nav">
-          <button 
-            className="btn-secondary" 
+        <div className="flex items-center gap-2 nav w-full md:w-auto justify-center">
+          <button
+            className="btn-secondary text-sm px-3 flex-1 md:flex-none justify-center"
             onClick={() => navigate('/upload')}
           >
-            Novo Levantamento
+            Novo
           </button>
-          <button 
-            className="btn-secondary" 
+          <button
+            className="btn-secondary text-sm px-3 flex-1 md:flex-none justify-center"
             onClick={() => {
               logout();
               navigate('/login');
@@ -59,7 +62,7 @@ export default function Dashboard() {
         </div>
       </header>
 
-      <main className="max-w-[1100px] mx-auto px-6 pb-16 grid gap-7">
+      <main className="max-w-[1100px] mx-auto px-4 md:px-6 pb-16 grid gap-7">
         <h2 className="text-app-text text-xl font-bold mb-4">Dashboards Operacionais</h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

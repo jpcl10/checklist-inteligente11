@@ -38,6 +38,13 @@ body {
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
 }
 
+@media (max-width: 640px) {
+  .card-glass {
+    padding: 20px;
+    border-radius: 12px;
+  }
+}
+
 /* Input Styles */
 .input-glass {
   width: 100%;
@@ -102,6 +109,18 @@ body {
   border: 1px solid var(--border);
   font-size: 0.8rem;
   color: var(--text);
+  white-space: nowrap; /* Prevent text wrapping inside pill */
+  flex-shrink: 0; /* Prevent shrinking in flex container */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
 }
 .step-item.active {
   background: var(--primary);

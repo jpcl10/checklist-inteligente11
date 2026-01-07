@@ -38,7 +38,39 @@ const loadInitialState = (): AppState => {
     if (!raw) return INITIAL_STATE;
     const parsed = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return INITIAL_STATE;
-    return { ...INITIAL_STATE, ...parsed };
+    
+    // Sanitize loaded state to avoid crashes
+    const sanitized = { ...INITIAL_STATE, ...parsed };
+    
+    // Ensure arrays don't contain null/undefined and have required props
+    if (Array.isArray(sanitized.sectors)) {
+      sanitized.sectors = sanitized.sectors
+        .filter((s: any) => s && typeof s === 'object')
+        .map((s: any) => ({ ...s, name: s.name || '' }));
+    } else {
+      sanitized.sectors = [];
+    }
+
+    if (Array.isArray(sanitized.workers)) {
+      sanitized.workers = sanitized.workers
+        .filter((w: any) => w && typeof w === 'object')
+        .map((w: any) => ({ ...w, name: w.name || '' }));
+    } else {
+      sanitized.workers = [];
+    }
+
+    // Ensure company exists and has name
+    if (!sanitized.company || typeof sanitized.company !== 'object') {
+      sanitized.company = { ...INITIAL_STATE.company };
+    } else {
+      sanitized.company = { 
+        ...INITIAL_STATE.company, 
+        ...sanitized.company,
+        name: sanitized.company.name || '' 
+      };
+    }
+
+    return sanitized;
   } catch {
     return INITIAL_STATE;
   }

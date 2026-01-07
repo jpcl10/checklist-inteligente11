@@ -95,6 +95,13 @@ export default function Login() {
           .clone-login main { grid-template-columns: 1fr; padding: 0 28px; }
           .clone-login .intro { display: none; }
         }
+        @media (max-width: 480px) {
+          .clone-login header { padding: 20px 24px; flex-direction: column; gap: 16px; align-items: flex-start; }
+          .clone-login main { padding: 0 20px; gap: 32px; }
+          .clone-login .card { padding: 24px; }
+          .clone-login header h1 { font-size: 1.2rem; }
+          .clone-login header h1 span { display: block; margin-left: 0; margin-top: 4px; font-size: 0.8rem; }
+        }
         `}
       </style>
       <header>

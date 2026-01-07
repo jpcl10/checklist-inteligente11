@@ -188,29 +188,34 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
 
   const processStructuredData = (data: any) => {
     // 1. Create Sectors with IDs
-    const sectors: SectorData[] = data.sectors.map((s: any, idx: number) => ({
-      id: `sec_${idx}_${Date.now()}`,
-      name: s.name,
-      process: '',
-      physicalEnv: '',
-      engineeringMeasures: '',
-      structure: [],
-      functions: s.functions.map((fn: string, fIdx: number) => ({
-        id: `func_${idx}_${fIdx}`,
-        name: fn,
-        sectorId: `sec_${idx}_${Date.now()}`, // Temporary
-        activities: [],
-        hours: '',
-        epis: [],
-        machines: '',
-        chemicals: '',
-        machinePhotos: [], // Initialize empty arrays for photos
-        chemicalPhotos: [],
-      })),
-      branch: null,
-      hazards: [],
-      photos: [], // Initialize sector photos
-    }));
+    const rawSectors = Array.isArray(data.sectors) ? data.sectors : [];
+    const sectors: SectorData[] = rawSectors
+      .filter((s: any) => s && typeof s === 'object')
+      .map((s: any, idx: number) => ({
+        id: `sec_${idx}_${Date.now()}`,
+        name: s.name || 'Setor sem nome',
+        process: '',
+        physicalEnv: '',
+        engineeringMeasures: '',
+        structure: [],
+        functions: Array.isArray(s.functions) 
+          ? s.functions.map((fn: string, fIdx: number) => ({
+              id: `func_${idx}_${fIdx}`,
+              name: fn || 'Função sem nome',
+              sectorId: `sec_${idx}_${Date.now()}`, // Temporary
+              activities: [],
+              hours: '',
+              epis: [],
+              machines: '',
+              chemicals: '',
+              machinePhotos: [], // Initialize empty arrays for photos
+              chemicalPhotos: [],
+            }))
+          : [],
+        branch: null,
+        hazards: [],
+        photos: [], // Initialize sector photos
+      }));
 
     // Fix IDs inside functions
     sectors.forEach((s) => {
@@ -220,26 +225,29 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
     });
 
     // 2. Map Workers (if available from PDF, usually empty for voice but handling just in case)
-    const workers: Worker[] = data.workers
-      ? data.workers.map((w: any, idx: number) => {
+    const rawWorkers = Array.isArray(data.workers) ? data.workers : [];
+    const workers: Worker[] = rawWorkers
+      .filter((w: any) => w && typeof w === 'object')
+      .map((w: any, idx: number) => {
+          const wName = w.name || '';
+          const wSector = w.sector || '';
           const matchedSector = sectors.find(
             (s) =>
-              s.name.toLowerCase().includes(w.sector.toLowerCase()) ||
-              w.sector.toLowerCase().includes(s.name.toLowerCase()),
+              s.name.toLowerCase().includes(wSector.toLowerCase()) ||
+              wSector.toLowerCase().includes(s.name.toLowerCase()),
           );
           return {
             id: `worker_${idx}`,
-            name: w.name,
-            role: w.role,
+            name: wName,
+            role: w.role || '',
             sectorId: matchedSector ? matchedSector.id : sectors[0]?.id || '',
             selected: false,
           };
-        })
-      : [];
+        });
 
     setState((prev) => ({
       ...prev,
-      company: { ...prev.company, name: data.companyName, code: data.code || '' },
+      company: { ...prev.company, name: data.companyName || prev.company.name, code: data.code || '' },
       sectors,
       workers,
     }));
@@ -1992,18 +2000,25 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
   return (
     <div className="min-h-screen font-sans pb-10" ref={scrollRef}>
       {/* Header */}
-      <header className="flex justify-between items-center px-6 py-6 md:px-12">
-        <h1 className="text-[1.3rem] font-semibold text-app-text">
-          Checklist Inteligente <span className="text-[0.85rem] font-normal text-app-muted ml-1.5">IA Assistida</span>
+      <header className="flex flex-col md:flex-row justify-between items-center px-4 py-4 md:px-12 gap-4">
+        <h1 className="text-xl md:text-2xl font-semibold text-app-text text-center md:text-left">
+          Checklist Inteligente{' '}
+          <span className="text-sm font-normal text-app-muted ml-1.5 inline-block">
+            IA Assistida
+          </span>
         </h1>
-        <div className="flex items-center gap-2 nav">
-          <button className="btn-secondary" onClick={prevStep}>Voltar</button>
-          <button className="btn-secondary" onClick={nextStep}>Avançar</button>
+        <div className="flex items-center gap-2 nav w-full md:w-auto justify-center">
+          <button className="btn-secondary flex-1 md:flex-none flex justify-center" onClick={prevStep}>
+            Voltar
+          </button>
+          <button className="btn-secondary flex-1 md:flex-none flex justify-center" onClick={nextStep}>
+            Avançar
+          </button>
         </div>
       </header>
 
-      {/* Steps */}
-      <div className="flex gap-2 px-6 pb-6 md:px-12 flex-wrap">
+      {/* Steps - Scrollable on mobile */}
+      <div className="flex gap-2 px-4 pb-4 md:px-12 overflow-x-auto no-scrollbar">
         {[
           { key: 'UPLOAD', label: 'Upload' },
           { key: 'COMPANY_DESC', label: 'Empresa' },
@@ -2027,7 +2042,11 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
       </div>
 
       {/* Content */}
-      <main id="main-content" className="max-w-[1100px] mx-auto px-6 pb-16 grid gap-7" tabIndex={-1}>
+      <main
+        id="main-content"
+        className="max-w-[1100px] mx-auto px-4 md:px-6 pb-16 grid gap-7"
+        tabIndex={-1}
+      >
         {state.step === 'UPLOAD' && renderUpload()}
         {state.step === 'COMPANY_DESC' && renderCompanyDesc()}
         {state.step === 'SECTOR_INTRO' && renderSectorIntro()}
