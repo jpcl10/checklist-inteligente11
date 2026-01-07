@@ -7,11 +7,14 @@ import { GoogleGenAI } from '@google/genai';
 import PDFDocument from 'pdfkit';
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 import crypto from 'crypto';
 import * as Sentry from '@sentry/node';
 
 dotenv.config();
 
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 const app = express();
 app.use(express.json({ limit: '10mb' }));
 const CORS_ORIGINS =
@@ -563,9 +566,8 @@ app.get('/api/ops/metrics', authenticateJWT(['admin', 'tecnico', 'auditor']), (r
 
 app.get('/api/health', (req, res) => res.json({ status: 'ok' }));
 
-// Servir arquivos estáticos do frontend em produção
 if (process.env.NODE_ENV === 'production') {
-  const distPath = path.join(process.cwd(), 'dist');
+  const distPath = path.join(__dirname, '../dist');
   if (fs.existsSync(distPath)) {
     app.use(express.static(distPath));
     app.get('/*', (req, res) => {
