@@ -67,7 +67,7 @@
     "prettier": "^3.4.2",
     "supertest": "^7.0.0",
     "tailwindcss": "^4.1.18",
-    "typescript": "~5.8.2",
+    "typescript": "~5.9.3",
     "vite": "^6.2.0",
     "vitest": "^2.1.9"
   }
