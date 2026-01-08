@@ -15,6 +15,17 @@ dotenv.config();
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+
+// Verify env loading
+if (!process.env.JWT_SECRET && process.env.NODE_ENV === 'production') {
+  console.warn('⚠️  WARNING: JWT_SECRET not set in environment variables. Using unsafe default.');
+}
+if (process.env.ADMIN_PASSWORD) {
+  console.log('✅ Loaded ADMIN_PASSWORD from environment');
+} else {
+  console.log('ℹ️  ADMIN_PASSWORD not set in environment (using default)');
+}
+
 const app = express();
 app.use(express.json({ limit: '10mb' }));
 const CORS_ORIGINS =
