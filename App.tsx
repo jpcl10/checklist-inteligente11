@@ -1,6 +1,5 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import {
-  Upload,
   CheckCircle,
   ChevronRight,
   AlertTriangle,
@@ -17,7 +16,6 @@ import {
   Building,
   Home,
   Check,
-  FileText,
   Users,
   Trash2,
 } from 'lucide-react';
@@ -253,6 +251,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
     }));
   };
 
+  /*
   const handleVoiceData = (data: any) => {
     processStructuredData(data);
   };
@@ -294,6 +293,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
       setIsAnalyzing(false);
     }
   };
+  */
 
   const startAssessment = () => {
     const now = Date.now();
@@ -810,15 +810,6 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
 
   const renderUpload = () => (
     <div className="flex flex-col items-center justify-center min-h-[60vh] text-center p-6">
-      <div className="w-20 h-20 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mb-6">
-        <Upload size={40} />
-      </div>
-      <h2 className="text-2xl font-bold mb-2">Checklist Inteligente</h2>
-      <p className="text-gray-500 mb-8 max-w-xs mx-auto">
-        Faça upload da lista ou dite os dados (Empresa, Setores, Funções) para preencher
-        automaticamente.
-      </p>
-
       {isAnalyzing && (
         <Card>
           <div className="flex flex-col items-center py-8 px-10">
@@ -855,39 +846,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
       )}
 
       {!isAnalyzing && !state.company.name && (
-        <div className="flex flex-col gap-4 w-full max-w-xs">
-          <div className="relative">
-            <input
-              type="file"
-              accept=".pdf"
-              onChange={handleFileUpload}
-              className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
-            />
-            <Button variant="outline" className="w-full">
-              <FileText size={20} /> Selecionar PDF
-            </Button>
-          </div>
-
-          <div className="relative flex items-center justify-center">
-            <span className="bg-gray-50 px-2 text-sm text-gray-500">OU</span>
-          </div>
-
-          <div className="flex flex-col items-center">
-            <VoiceRecorder
-              onTranscription={handleVoiceData}
-              mode="json"
-              label="Ditar Dados (Voz)"
-            />
-            <p className="text-sm text-gray-400 mt-3 text-center px-4 leading-relaxed">
-              Dite: Código ou nome da empresa, setores, funções de cada setor e nomes dos
-              funcionários.
-            </p>
-          </div>
-
-          <div className="relative flex items-center justify-center">
-            <span className="bg-gray-50 px-2 text-sm text-gray-400">OU</span>
-          </div>
-
+        <div className="flex flex-col gap-4 w-full">
           <Card title="Preencher Manualmente">
             <div className="space-y-3">
               <Input
@@ -921,7 +880,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
 
                 <div className="space-y-3">
                   {manualSectors.map((sec, i) => (
-                    <div key={i} className="border rounded-lg p-3">
+                    <div key={i} className="border border-white/10 bg-white/5 rounded-lg p-3">
                       <div className="flex items-center gap-2 mb-2">
                         <input
                           type="text"
@@ -932,7 +891,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                             setManualSectors(arr);
                           }}
                           placeholder="Nome do Setor"
-                          className="flex-1 p-2 border border-gray-300 rounded-lg"
+                          className="flex-1 p-2 border border-white/10 rounded-lg bg-black/20 text-white placeholder-gray-500"
                         />
                         <button
                           onClick={() => {
@@ -944,7 +903,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                             setManualFunctionInputs(f);
                           }}
                           type="button"
-                          className="px-2 py-2 bg-white border border-gray-300 rounded-lg text-gray-600 hover:bg-gray-100"
+                          className="px-2 py-2 bg-white/10 border border-white/10 rounded-lg text-gray-300 hover:bg-white/20"
                         >
                           <Trash2 size={16} />
                         </button>
@@ -960,7 +919,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                             setManualFunctionInputs(arr);
                           }}
                           placeholder="Adicionar função"
-                          className="flex-1 p-2 border border-gray-300 rounded-lg"
+                          className="flex-1 p-2 border border-white/10 rounded-lg bg-black/20 text-white placeholder-gray-500"
                         />
                         <button
                           onClick={() => {
@@ -974,7 +933,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                             setManualFunctionInputs(arr);
                           }}
                           type="button"
-                          className="px-4 py-2 rounded-lg border border-brand-300 text-brand-700 hover:bg-brand-50 text-sm"
+                          className="px-4 py-2 rounded-lg border border-brand-500/30 text-brand-300 hover:bg-brand-500/10 text-sm"
                         >
                           Adicionar
                         </button>
@@ -985,7 +944,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                           {sec.functions.map((fn, idx) => (
                             <div
                               key={idx}
-                              className="flex items-center gap-2 px-3 py-1.5 border rounded text-sm"
+                              className="flex items-center gap-2 px-3 py-1.5 border border-white/10 bg-white/5 rounded text-sm text-gray-200"
                             >
                               <span>{fn}</span>
                               <button
@@ -995,7 +954,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                                   setManualSectors(s);
                                 }}
                                 type="button"
-                                className="text-red-600"
+                                className="text-red-400 hover:text-red-300"
                               >
                                 <X size={12} />
                               </button>
@@ -1008,7 +967,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                 </div>
 
                 <div className="mt-3">
-                  <label className="text-sm font-bold text-gray-600 uppercase mb-2 block">
+                  <label className="text-sm font-bold text-gray-400 uppercase mb-2 block">
                     Sugestões Inteligentes
                   </label>
                   <div className="flex flex-wrap gap-2">
@@ -1023,7 +982,7 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
                           ]);
                           setManualFunctionInputs((prev) => [...prev, '']);
                         }}
-                        className="px-3 py-1.5 text-sm rounded-full border border-brand-300 text-brand-700 hover:bg-brand-50"
+                        className="px-3 py-1.5 text-sm rounded-full border border-brand-500/30 text-brand-300 hover:bg-brand-500/10 bg-black/20"
                       >
                         {tpl.name}
                       </button>
@@ -1089,15 +1048,30 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
     </Card>
   );};
 
-  const renderSectorIntro = () => (
-    <div className="text-center py-10">
-      <h2 className="text-2xl font-bold mb-4">
-        Setor: {state.sectors[state.currentSectorIdx].name}
-      </h2>
-      <p className="text-gray-500 mb-8">Vamos iniciar o levantamento de riscos deste setor.</p>
-      <Button onClick={nextStep}>Iniciar Setor</Button>
-    </div>
-  );
+  const renderSectorIntro = () => {
+    const sector = state.sectors[state.currentSectorIdx];
+    if (!sector) {
+      return (
+        <Card>
+          <div className="text-center py-10">
+            <p className="text-white mb-4">Nenhum setor encontrado.</p>
+            <Button onClick={() => setStep('COMPANY_DESC')}>Voltar</Button>
+          </div>
+        </Card>
+      );
+    }
+    return (
+      <Card>
+        <div className="text-center py-10">
+          <h2 className="text-2xl font-bold mb-4 text-white">
+            Setor: {sector.name}
+          </h2>
+          <p className="text-gray-400 mb-8">Vamos iniciar o levantamento de riscos deste setor.</p>
+          <Button onClick={nextStep}>Iniciar Setor</Button>
+        </div>
+      </Card>
+    );
+  };
 
   const renderSectorChar = () => {
     const sector = state.sectors[state.currentSectorIdx];
@@ -1998,70 +1972,63 @@ export default function App({ initialStep }: { initialStep?: AppState['step'] })
   };
 
   return (
-    <div className="min-h-screen font-sans pb-10" ref={scrollRef}>
-      {/* Header */}
-      <header className="flex flex-col md:flex-row justify-between items-center px-4 py-4 md:px-12 gap-4">
-        <h1 className="text-xl md:text-2xl font-semibold text-app-text text-center md:text-left">
-          Checklist Inteligente{' '}
-          <span className="text-sm font-normal text-app-muted ml-1.5 inline-block">
-            IA Assistida
-          </span>
-        </h1>
-        <div className="flex items-center gap-2 nav w-full md:w-auto justify-center">
-          <button className="btn-secondary flex-1 md:flex-none flex justify-center" onClick={prevStep}>
-            Voltar
-          </button>
-          <button className="btn-secondary flex-1 md:flex-none flex justify-center" onClick={nextStep}>
-            Avançar
-          </button>
-        </div>
-      </header>
-
-      {/* Steps - Scrollable on mobile */}
-      <div className="flex gap-2 px-4 pb-4 md:px-12 overflow-x-auto no-scrollbar">
-        {[
-          { key: 'UPLOAD', label: 'Upload' },
-          { key: 'COMPANY_DESC', label: 'Empresa' },
-          { key: 'SECTOR_INTRO', label: 'Setores' },
-          { key: 'SECTOR_CHAR', label: 'Caracterização' },
-          { key: 'FUNCTION_CHAR', label: 'Funções' },
-          { key: 'HAZARD_IDENT', label: 'Perigos' },
-          { key: 'HAZARD_CONTROLS', label: 'Controles' },
-          { key: 'WORKERS', label: 'Trabalhadores' },
-          { key: 'REVIEW', label: 'Revisão' },
-          { key: 'REPORT', label: 'Relatório' },
-        ].map((s) => (
-          <div
-            key={s.key}
-            className={`step-item cursor-pointer ${state.step === s.key ? 'active' : ''}`}
-            onClick={() => setStep(s.key as AppState['step'])}
-          >
-            {s.label}
-          </div>
-        ))}
+    <div className="min-h-screen flex flex-col" ref={scrollRef}>
+      {/* HEADER */}
+      <div className="header">
+        <h1>Checklist Inteligente – IA Assistida</h1>
+        <p>Criação guiada de checklist de segurança do trabalho</p>
       </div>
 
-      {/* Content */}
-      <main
-        id="main-content"
-        className="max-w-[1100px] mx-auto px-4 md:px-6 pb-16 grid gap-7"
-        tabIndex={-1}
-      >
-        {state.step === 'UPLOAD' && renderUpload()}
-        {state.step === 'COMPANY_DESC' && renderCompanyDesc()}
-        {state.step === 'SECTOR_INTRO' && renderSectorIntro()}
-        {state.step === 'SECTOR_CHAR' && renderSectorChar()}
-        {state.step === 'FUNCTION_CHAR' && renderFunctionChar()}
-        {state.step === 'HAZARD_IDENT' && renderHazardIdent()}
-        {state.step === 'HAZARD_CONTROLS' && renderHazardControls()}
-        {state.step === 'WORKERS' && renderWorkers()}
-        {state.step === 'REVIEW' && renderReview()}
-        {state.step === 'REPORT' && renderReport()}
-      </main>
+      {/* LAYOUT */}
+      <div className="container-layout">
+        {/* SIDEBAR */}
+        <div className="sidebar">
+          {[
+            { key: 'UPLOAD', label: '01 • Upload' },
+            { key: 'COMPANY_DESC', label: '02 • Empresa' },
+            { key: 'SECTOR_INTRO', label: '03 • Setores' },
+            { key: 'SECTOR_CHAR', label: '04 • Caracterização' },
+            { key: 'FUNCTION_CHAR', label: '05 • Funções' },
+            { key: 'HAZARD_IDENT', label: '06 • Perigos' },
+            { key: 'HAZARD_CONTROLS', label: '07 • Controles' },
+            { key: 'WORKERS', label: '08 • Trabalhadores' },
+            { key: 'REVIEW', label: '09 • Revisão' },
+            { key: 'REPORT', label: '10 • Relatório' },
+          ].map((s) => (
+            <div
+              key={s.key}
+              className={`step-item ${state.step === s.key ? 'active' : ''}`}
+              onClick={() => setStep(s.key as AppState['step'])}
+            >
+              {s.label}
+            </div>
+          ))}
+        </div>
 
-      <footer className="text-center text-xs text-slate-400 p-6">
-        © 2025 Checklist Inteligente • Automação e IA aplicada à segurança do trabalho
-      </footer>
+        {/* CONTENT */}
+        <div className="content-area">
+          <main id="main-content" className="w-full flex justify-center" tabIndex={-1}>
+            {/* The individual render functions return <Card> which now has max-width: 720px via .card-glass */}
+            {state.step === 'UPLOAD' && renderUpload()}
+            {state.step === 'COMPANY_DESC' && renderCompanyDesc()}
+            {state.step === 'SECTOR_INTRO' && renderSectorIntro()}
+            {state.step === 'SECTOR_CHAR' && renderSectorChar()}
+            {state.step === 'FUNCTION_CHAR' && renderFunctionChar()}
+            {state.step === 'HAZARD_IDENT' && renderHazardIdent()}
+            {state.step === 'HAZARD_CONTROLS' && renderHazardControls()}
+            {state.step === 'WORKERS' && renderWorkers()}
+            {state.step === 'REVIEW' && renderReview()}
+            {state.step === 'REPORT' && renderReport()}
+          </main>
+        </div>
+      </div>
+
+      {/* FOOTER */}
+      <div className="footer-bar">
+        <button className="btn-secondary" onClick={prevStep}>Voltar</button>
+        <button className="btn-primary" onClick={nextStep}>Avançar etapa →</button>
+      </div>
+
       <ToastContainer />
     </div>
   );

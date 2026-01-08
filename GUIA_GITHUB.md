@@ -1,81 +1,65 @@
-# Guia: Como Subir seu Projeto para o GitHub
+# Guia de Publicação no GitHub
 
-Este guia vai te ajudar a colocar o **Checklist Inteligente** no GitHub, passo a passo, mesmo que você nunca tenha feito isso antes.
+Este guia passo a passo ajudará você a enviar seu projeto "Checklist Inteligente" para o GitHub.
 
-## 1. Instalar o Git (Se não tiver)
+## Pré-requisitos
 
-Como seu terminal mostrou que o comando `git` não foi encontrado, você precisa instalá-lo:
+1.  Ter o **Git** instalado no seu computador.
+2.  Ter uma conta no **GitHub**.
 
-1.  Acesse: [git-scm.com/downloads](https://git-scm.com/downloads)
-2.  Baixe a versão para **Windows**.
-3.  Instale (pode ir clicando em "Next" em tudo, as opções padrão são ótimas).
-4.  **Importante**: Após instalar, feche e abra seu terminal (ou VS Code) novamente para ele reconhecer o comando.
+## Passo 1: Criar um Repositório no GitHub
 
-## 2. Configurar o Git (Apenas na primeira vez)
+1.  Acesse [github.com/new](https://github.com/new).
+2.  No campo **Repository name**, digite um nome para o projeto (ex: `checklist-inteligente-ia`).
+3.  Escolha se o repositório será **Public** (público) ou **Private** (privado).
+4.  **Não** marque as opções de "Initialize this repository with..." (README, .gitignore, etc), pois já temos isso localmente.
+5.  Clique em **Create repository**.
 
-Abra seu terminal (PowerShell ou CMD) e rode esses comandos, trocando pelos seus dados:
+## Passo 2: Inicializar o Git no Projeto (Se ainda não fez)
 
-```bash
-git config --global user.name "Seu Nome"
-git config --global user.email "seu.email@exemplo.com"
-```
-
-## 3. Criar o Repositório no GitHub
-
-1.  Entre na sua conta no [GitHub](https://github.com).
-2.  Clique no **+** (canto superior direito) -> **New repository**.
-3.  **Repository name**: Digite `checklist-inteligente` (ou o nome que preferir).
-4.  **Public/Private**: Escolha **Private** (Recomendado para projetos da empresa/pessoais) ou Public.
-5.  **Não marque** as opções "Add a README", ".gitignore" ou "License" (pois já temos esses arquivos no projeto).
-6.  Clique em **Create repository**.
-
-## 4. Enviar o Código (Do seu PC para o GitHub)
-
-Agora, volte para a pasta do seu projeto no seu computador.
-Abra o terminal **dentro da pasta do projeto** e rode os comandos abaixo, um por um:
+Abra o terminal na pasta do projeto (`c:\Users\João Pedro\Downloads\checklist-inteligente (2)`) e execute os comandos abaixo, um por um:
 
 ```bash
-# 1. Iniciar o repositório local
+# Inicializa o repositório git local
 git init
 
-# 2. Adicionar todos os arquivos
+# Adiciona todos os arquivos ao controle de versão
 git add .
 
-# 3. Salvar a primeira versão (commit)
-git commit -m "Versão inicial: App pronto para deploy"
+# Cria o primeiro commit (salva o estado atual)
+git commit -m "Primeiro commit: Estrutura inicial e layout responsivo"
+```
 
-# 4. Definir a branch principal como 'main'
+## Passo 3: Conectar com o GitHub
+
+Copie o link do repositório que você criou no Passo 1 (algo como `https://github.com/SEU_USUARIO/checklist-inteligente-ia.git`) e use no comando abaixo:
+
+```bash
+# Renomeia a branch principal para 'main' (padrão atual)
 git branch -M main
 
-# 5. Conectar com o GitHub
-# COPIE o comando que o GitHub te mostrou na página do repositório criado.
-# Será algo parecido com:
-git remote add origin https://github.com/jpcl10/checklist-inteligente1.git
-https://github.com/jpcl10/checklist-inteligente.git
-https://github.com/jpcl10/checklist-inteligente1.git
-# 6. Enviar os arquivos
+# Adiciona o repositório remoto (SUBSTITUA A URL PELA SUA)
+git remote add origin https://github.com/SEU_USUARIO/checklist-inteligente-ia.git
+
+# Envia os arquivos para o GitHub
 git push -u origin main
 ```
 
-> **Atenção no Login**: Ao rodar o último comando (`git push`), uma janela deve abrir pedindo para você fazer login no GitHub. Basta autorizar.
+## Passo 4: Atualizações Futuras
 
-## 5. Próximos Passos (Easypanel)
+Sempre que você fizer alterações no código e quiser salvar no GitHub:
 
-Agora que o código está no GitHub:
+```bash
+git add .
+git commit -m "Descrição do que você mudou"
+git push
+```
 
-1.  Vá no seu **Easypanel**.
-2.  Crie o App.
-3.  Em **Source**, coloque o link do repositório (ex: `https://github.com/jpcl10/checklist-inteligente1.git`).
-4.  Se o repositório for **Privado**, você precisará gerar um "Token" no GitHub ou conectar sua conta do GitHub ao Easypanel (geralmente ele pede isso na hora).
+## Resolução de Problemas Comuns
+
+-   **Erro de Permissão:** Se pedir senha, use seu **Token de Acesso Pessoal** (Settings -> Developer settings -> Personal access tokens) em vez da senha da conta, se estiver usando HTTPS.
+-   **Erro "remote origin already exists":** Significa que já existe um link remoto. Use `git remote set-url origin NOVA_URL` para corrigir se necessário.
 
 ---
 
-## Dicas Úteis
-
-- **Atualizações**: Sempre que alterar algo no código:
-    ```bash
-    git add .
-    git commit -m "Descreva o que mudou"
-    git push
-    ```
-- **Segurança**: O arquivo `.env` (onde ficam suas senhas) **NÃO** vai para o GitHub (configuramos isso no `.gitignore`). Isso é correto e seguro. Você deve colocar essas senhas direto no painel do Easypanel (Variáveis de Ambiente).
+**Dica:** O arquivo `.gitignore` já está configurado para não enviar pastas pesadas como `node_modules` ou arquivos sensíveis como `.env`.

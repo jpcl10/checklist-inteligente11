@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Checklist Inteligente – IA Assistida</title>
+
+<style>
+:root {
+  --bg-main: #0b1020;
+  --bg-gradient: linear-gradient(135deg, #0b1020, #0f172a);
+  --card-bg: rgba(255,255,255,0.06);
+  --border: rgba(255,255,255,0.1);
+  --primary: #6366f1;
+  --primary-light: #7c7cff;
+  --text-main: #e5e7eb;
+  --text-muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.header p {
+  font-size: 13px;
+  margin-top: 4px;
+  color: var(--text-muted);
+}
+
+/* LAYOUT */
+.container {
+  flex: 1;
+  display: flex;
+}
+
+/* SIDEBAR (DESKTOP) */
+.sidebar {
+  width: 260px;
+  padding: 20px;
+  border-right: 1px solid var(--border);
+}
+
+.step {
+  padding: 10px 14px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.step.active {
+  background: rgba(99,102,241,0.15);
+  border: 1px solid var(--primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 32px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 720px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.card small {
+  color: var(--primary-light);
+  font-weight: 600;
+}
+
+.card h2 {
+  margin: 8px 0 6px;
+}
+
+.card p {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+/* FORM */
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  background: rgba(0,0,0,0.3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: #fff;
+}
+
+/* MODE */
+.mode {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.mode-card {
+  flex: 1;
+  min-width: 220px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.mode-card.active {
+  background: rgba(99,102,241,0.15);
+  border-color: var(--primary);
+}
+
+/* FOOTER */
+.footer {
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 14px;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff;
+}
+
+/* 🔥 MOBILE ADJUSTMENTS */
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .step {
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .content {
+    padding: 20px 16px;
+  }
+
+  .card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .mode {
+    flex-direction: column;
+  }
+
+  .footer {
+    position: sticky;
+    bottom: 0;
+    background: #0b1020;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Checklist Inteligente – IA Assistida</h1>
+  <p>Criação guiada de checklist de segurança do trabalho</p>
+</div>
+
+<div class="container">
+
+  <div class="sidebar">
+    <div class="step active">01 Empresa</div>
+    <div class="step">02 Setores</div>
+    <div class="step">03 Funções</div>
+    <div class="step">04 Perigos</div>
+    <div class="step">05 Controles</div>
+  </div>
+
+  <div class="content">
+    <div class="card">
+      <small>Etapa 01 de 09</small>
+      <h2>Dados da Empresa</h2>
+      <p>Preencha os dados básicos para iniciar o checklist.</p>
+
+      <div class="form-group">
+        <label>Nome da empresa</label>
+        <input placeholder="Construtora Exemplo LTDA">
+      </div>
+
+      <div class="form-group">
+        <label>Código interno</label>
+        <input placeholder="C-2024-001">
+      </div>
+
+      <div class="form-group">
+        <label>Modo de preenchimento</label>
+        <div class="mode">
+          <div class="mode-card active">
+            <strong>🤖 IA Assistida</strong>
+            <p>Sugestões automáticas inteligentes.</p>
+          </div>
+          <div class="mode-card">
+            <strong>✍️ Manual</strong>
+            <p>Controle total do preenchimento.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <button class="btn-secondary">Voltar</button>
+  <button class="btn-primary">Avançar →</button>
+</div>
+
+</body>
+</html>
